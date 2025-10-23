@@ -1,4 +1,5 @@
 Welcome to the MyMobilApp wiki!
+
 learn everything about it in the link
 
-[LLUVIA_DE_IDEAS 2.pdf](https://github.com/user-attachments/files/23108538/LLUVIA_DE_IDEAS.2.pdf)
+[Proyecto(Idea_final).pdf](https://github.com/user-attachments/files/23109241/Proyecto.Idea_final.pdf)
